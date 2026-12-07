@@ -1,0 +1,70 @@
+
+/*
+    p1.id = "1000";
+    p1.name = "abdulwahab";
+    p1.phoneNumber = "0507423930";
+    p1.age = 30;
+    p1.email = "abdulwahabalsubit@smail.sa";
+
+
+    p2.id = "2000";
+    p2.name = "Naif";
+    p2.phoneNumber = "055555555555555";
+    p2.age = 25;
+    p2.email = "naif@gmail.com";
+
+    p3.id = "3000";
+    p3.name = "wareef";
+    p3.phoneNumber = "0588349274";
+    p3.age = 18;
+    p3.email = "wareef";
+
+
+    System.out.println("========== info about  " + p1.name + " ===============");
+    System.out.println("id: " + p1.id);
+    System.out.println("name: " + p1.name);
+    System.out.println("age: " + p1.age);
+    System.out.println("phone number: " + p1.phoneNumber);
+    System.out.println("email: " + p1.email);
+    System.out.println("++++++++++++++++++++");
+
+    System.out.println("========== info about person " + p2.name + " ===============");
+    System.out.println("id: " + p1.id);
+    System.out.println("name: " + p2.name);
+    System.out.println("age: " + p2.age);
+    System.out.println("phone number: " + p2.phoneNumber);
+    System.out.println("email: " + p2.email);
+    System.out.println("++++++++++++++++++++");
+
+    System.out.println("========== info about person " + p3.name + " ===============");
+    System.out.println("id: " + p1.id);
+    System.out.println("name: " + p3.name);
+    System.out.println("age: " + p3.age);
+    System.out.println("phone number: " + p3.phoneNumber);
+    System.out.println("email: " + p3.email);
+    System.out.println("++++++++++++++++++++");
+
+    System.out.println("========== info about person " + p4.name + " ===============");
+    System.out.println("id: " + p1.id);
+    System.out.println("name: " + p4.name);
+    System.out.println("age: " + p4.age);
+    System.out.println("phone number: " + p4.phoneNumber);
+    System.out.println("email: " + p4.email);
+    System.out.println("++++++++++++++++++++");
+
+    System.out.println("========== info about person " + p5.name + " ===============");
+    System.out.println("id: " + p5.id);
+    System.out.println("name: " + p5.name);
+    System.out.println("age: " + p5.age);
+    System.out.println("phone number: " + p5.phoneNumber);
+    System.out.println("email: " + p5.email);
+    System.out.println("++++++++++++++++++++");
+
+    System.out.println("========== info about person " + p6.name + " ===============");
+    System.out.println("id: " + p6.id);
+    System.out.println("name: " + p6.name);
+    System.out.println("age: " + p6.age);
+    System.out.println("phone number: " + p6.phoneNumber);
+    System.out.println("email: " + p6.email);
+    System.out.println("++++++++++++++++++++");
+*/

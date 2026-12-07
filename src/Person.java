@@ -26,6 +26,11 @@ public class Person {
             System.out.println("the phone number less then or grater than 10 digit");
     }
 
+    public Person(String id, String name) {
+        this.id = id;
+        this.name = name;
+    }
+
 
     public void setId(String id) {
         this.id = id;

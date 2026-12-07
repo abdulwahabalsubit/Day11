@@ -8,7 +8,17 @@ void main() {
     Person p5 = new Person("5000", "abdulmalik", 60, "abdulmalik@gmail.comf", "0553365343");
     Person p6 = new Person("6000", "saeed", 40, "saeed#gmail.comf", "05538943");
 
-//    System.out.println("abdw@test.ss".lastIndexOf("."));
+    Teacher t1 = new Teacher("T0001", "ahmed", 35, "t1@teacher.dev", "0567890", 7000, "Java");
+    Teacher t2 = new Teacher("T0002", "saad", 36, "t2@teacher.dev", "0567890", 7000, "Java");
+    Teacher t3 = new Teacher("T0003", "yazeed", 37, "t3@teacher.dev", "0567890", 7000, "Java");
+
+    FullTime tf1 = new FullTime("T0005", "F0005", 35, "t5@teacher.dev", "05555555", 8000, "ruby", 100);
+    PartTime tp1 = new PartTime("T0005", "F0005", 35, "t@teacher.dev", "05555555", 8000, "PHP", 6);
+
+
+    Student s1 = new Student("S0001", "student1", 20, "s1@student.dev", "056899438798", 1441);
+    Student s2 = new Student("S0001", "student3", 21, "s2@student.dev", "056899438798", 1445);
+    Student s3 = new Student("S0001", "student3", 22, "s3@student.dev", "056899438798", 1443);
 
     p1.setId("1000");
     p1.setName("abdulwahab");
@@ -77,76 +87,72 @@ void main() {
     System.out.println("email: " + p6.getEmail());
     System.out.println("++++++++++++++++++++");
 
+    System.out.println();
+    System.out.println("-------------Teacher Details------------");
+    System.out.println();
 
-/*
-    p1.id = "1000";
-    p1.name = "abdulwahab";
-    p1.phoneNumber = "0507423930";
-    p1.age = 30;
-    p1.email = "abdulwahabalsubit@smail.sa";
-
-
-    p2.id = "2000";
-    p2.name = "Naif";
-    p2.phoneNumber = "055555555555555";
-    p2.age = 25;
-    p2.email = "naif@gmail.com";
-
-    p3.id = "3000";
-    p3.name = "wareef";
-    p3.phoneNumber = "0588349274";
-    p3.age = 18;
-    p3.email = "wareef";
-
-
-    System.out.println("========== info about  " + p1.name + " ===============");
-    System.out.println("id: " + p1.id);
-    System.out.println("name: " + p1.name);
-    System.out.println("age: " + p1.age);
-    System.out.println("phone number: " + p1.phoneNumber);
-    System.out.println("email: " + p1.email);
+    System.out.println("========== info about teacher " + t1.getName() + " ===============");
+    System.out.println("id: " + t1.getId());
+    System.out.println("teacher name: " + t1.getName());
+    System.out.println("age: " + t1.getAge());
+    System.out.println("phone number: " + t1.getPhoneNumber());
+    System.out.println("email: " + t1.getEmail());
+    System.out.println("salary: " + t1.getSalary());
+    System.out.println("subject: " + t1.getSubject());
+    System.out.println("exprinceYear: " + t1.getExprinceYear());
     System.out.println("++++++++++++++++++++");
 
-    System.out.println("========== info about person " + p2.name + " ===============");
-    System.out.println("id: " + p1.id);
-    System.out.println("name: " + p2.name);
-    System.out.println("age: " + p2.age);
-    System.out.println("phone number: " + p2.phoneNumber);
-    System.out.println("email: " + p2.email);
+    System.out.println("========== info about teacher " + t2.getName() + " ===============");
+    System.out.println("id: " + t2.getId());
+    System.out.println("teacher name: " + t2.getName());
+    System.out.println("age: " + t2.getAge());
+    System.out.println("phone number: " + t2.getPhoneNumber());
+    System.out.println("email: " + t2.getEmail());
+    System.out.println("salary: " + t2.getSalary());
+    System.out.println("subject: " + t2.getSubject());
+    System.out.println("exprinceYear: " + t2.getExprinceYear());
     System.out.println("++++++++++++++++++++");
 
-    System.out.println("========== info about person " + p3.name + " ===============");
-    System.out.println("id: " + p1.id);
-    System.out.println("name: " + p3.name);
-    System.out.println("age: " + p3.age);
-    System.out.println("phone number: " + p3.phoneNumber);
-    System.out.println("email: " + p3.email);
+    System.out.println("========== info about teacher " + t1.getName() + " ===============");
+    System.out.println("id: " + t3.getId());
+    System.out.println("teacher name: " + t3.getName());
+    System.out.println("age: " + t3.getAge());
+    System.out.println("phone number: " + t3.getPhoneNumber());
+    System.out.println("email: " + t3.getEmail());
+    System.out.println("salary: " + t3.getSalary());
+    System.out.println("subject: " + t3.getSubject());
+    System.out.println("exprinceYear: " + t3.getExprinceYear());
     System.out.println("++++++++++++++++++++");
 
-    System.out.println("========== info about person " + p4.name + " ===============");
-    System.out.println("id: " + p1.id);
-    System.out.println("name: " + p4.name);
-    System.out.println("age: " + p4.age);
-    System.out.println("phone number: " + p4.phoneNumber);
-    System.out.println("email: " + p4.email);
+
+    System.out.println();
+    System.out.println("-------------Teacher Full Time Details------------");
+    System.out.println();
+
+    System.out.println("========== info about teacher " + tf1.getName() + " ===============");
+    System.out.println("id: " + tf1.getId());
+    System.out.println("teacher name: " + tf1.getName());
+    System.out.println("age: " + tf1.getAge());
+    System.out.println("phone number: " + tf1.getPhoneNumber());
+    System.out.println("email: " + tf1.getEmail());
+    System.out.println("salary: " + tf1.getSalary());
+    System.out.println("subject: " + tf1.getSubject());
+    System.out.println("bounce: " + tf1.calcuateSarlary());
     System.out.println("++++++++++++++++++++");
 
-    System.out.println("========== info about person " + p5.name + " ===============");
-    System.out.println("id: " + p5.id);
-    System.out.println("name: " + p5.name);
-    System.out.println("age: " + p5.age);
-    System.out.println("phone number: " + p5.phoneNumber);
-    System.out.println("email: " + p5.email);
-    System.out.println("++++++++++++++++++++");
+    System.out.println();
+    System.out.println("-------------Teacher Part Time Details------------");
+    System.out.println();
 
-    System.out.println("========== info about person " + p6.name + " ===============");
-    System.out.println("id: " + p6.id);
-    System.out.println("name: " + p6.name);
-    System.out.println("age: " + p6.age);
-    System.out.println("phone number: " + p6.phoneNumber);
-    System.out.println("email: " + p6.email);
+    System.out.println("========== info about teacher " + tp1.getName() + " ===============");
+    System.out.println("id: " + tp1.getId());
+    System.out.println("teacher name: " + tp1.getName());
+    System.out.println("age: " + tp1.getAge());
+    System.out.println("phone number: " + tp1.getPhoneNumber());
+    System.out.println("email: " + tp1.getEmail());
+    System.out.println("salary: " + tp1.getSalary());
+    System.out.println("subject: " + tp1.getSubject());
+    System.out.println("bounce: " + tp1.calcuateSarlary());
     System.out.println("++++++++++++++++++++");
-*/
-
 
 }
