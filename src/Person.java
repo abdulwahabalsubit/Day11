@@ -1,4 +1,4 @@
-public class Person {
+public class Person implements Institute {
     private String id;
     private String name;
     private String phoneNumber;
@@ -85,5 +85,20 @@ public class Person {
 
     public String getEmail() {
         return email;
+    }
+
+    @Override
+    public void instaitueName() {
+        System.out.println("Tuwaq");
+    }
+
+    @Override
+    public void location() {
+        System.out.println("Riyad");
+    }
+
+    @Override
+    public void conntact() {
+        System.out.println("056677788");
     }
 }

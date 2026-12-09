@@ -22,8 +22,8 @@ public class PartTime extends Teacher {
 
         return partTime;
     }
-    public double calcuateSarlary()
-    {
+    public int getSaraly() {
         return hours * 1.5;
     }
+
 }

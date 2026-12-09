@@ -17,8 +17,9 @@ public class FullTime extends Teacher {
         this.bounce = bounce;
     }
 
-    public int calcuateSarlary() {
+    public int getSaraly() {
         return bounce + getSalary();
     }
+
 
 }
